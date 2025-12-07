@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Dikshya Thapa",
+        "email": "dikshya428@gmail.com",
+        "password": "$2y$10$w7YGC7CnsozVB.c4HmWZA.l8.j3puRrPK4nWbjw2Ese.AwbDK13Dm",
+        "registered_at": "2025-12-07 03:32:48"
+    },
+    {
+        "name": "Dikshya Thapa",
+        "email": "dikshya428@gmail.com",
+        "password": "$2y$10$Kb.lroi\/tQ6ZqSPiMvmAK.EjBCk7y.xgXUg02jNmT3fYYrHe1rBRq",
+        "registered_at": "2025-12-07 03:35:38"
+    },
+    {
+        "name": "Prajwal Giri",
+        "email": "prajwalgiri123@gmail.com",
+        "password": "$2y$10$birNH\/gyGv4doqSpykZDQ.aFrzfIW\/M3Yh3e2N.XFAikDqcktb2xS",
+        "registered_at": "2025-12-07 03:36:43"
+    }
+]
